@@ -1,6 +1,12 @@
-# Transportation-Problem-Algorithms
-Transportation Problem Algorithms such as North West Corner Method, Least Cost Method and Vogel's Approximation Method
+# Transportation Problem Algorithms
 
-# https://ieeexplore.ieee.org/document/10037348
+Python implementations of the classic starting-solution methods for the transportation problem, which is about shipping goods from several suppliers to several destinations at the lowest total cost.
 
-The code builds on the work in the paper and deals with the limitations as well. Unbalanced problems have now been solved through the code as well.
+- **North-West Corner Method**
+- **Least Cost Method**
+
+This builds on the approach in [this IEEE paper](https://ieeexplore.ieee.org/document/10037348) (our work on petroleum transport in Nigerian cities) and fixes one of its limits: **unbalanced problems**, where total supply does not equal total demand, are handled too.
+
+## Running
+
+Open `Transportation method.ipynb`, enter your supply, demand and cost matrix, and run it. It needs only `numpy`.
